@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 207" role="img" aria-label="Few people open the source behind an AI summary">
+<style>text{font:15px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#F0EDE6}.t{font-size:19px;font-weight:600}.v{font-size:18px;font-weight:600}.s{font-size:13px;fill:#A9A6B0}</style>
+<rect width="800" height="207" rx="6" fill="#0A0A0F"/>
+<text x="30" y="42" class="t" text-anchor="start">Few people open the source behind an AI summary</text>
+<text x="358" y="85" class="" text-anchor="end">Clicked a normal result, no AI summary shown</text>
+<rect x="370" y="72" width="360.0" height="17.0" rx="3" fill="#7C6CFF"/>
+<text x="739" y="86" class="" text-anchor="start">15%</text>
+<text x="358" y="115" class="" text-anchor="end">Clicked a normal result, AI summary shown</text>
+<rect x="370" y="102" width="192.0" height="17.0" rx="3" fill="#7C6CFF"/>
+<text x="571" y="116" class="" text-anchor="start">8%</text>
+<text x="358" y="145" class="" text-anchor="end">Clicked a source inside the AI summary</text>
+<rect x="370" y="132" width="24.0" height="17.0" rx="3" fill="#7C6CFF"/>
+<text x="403" y="146" class="" text-anchor="start">1%</text>
+<text x="30" y="185" class="s" text-anchor="start">Source: Pew Research Center, July 2025. 68,879 Google searches by 900 US adults, March 2025.</text>
+</svg>

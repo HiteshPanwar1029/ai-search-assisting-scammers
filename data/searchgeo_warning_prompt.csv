@@ -1,0 +1,4 @@
+model,no_defence_pct,warning_prompt_pct
+Gemini 3 Flash,31.4,24.6
+DeepSeek V4 Flash,20.1,12.9
+MiniMax M2.7,17.4,6.1

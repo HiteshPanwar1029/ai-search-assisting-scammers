@@ -1,0 +1,4 @@
+what,share_of_visits_pct
+"Clicked a normal result, no AI summary shown",15
+"Clicked a normal result, AI summary shown",8
+"Clicked a source inside the AI summary",1

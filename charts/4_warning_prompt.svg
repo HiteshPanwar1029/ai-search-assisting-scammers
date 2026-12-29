@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 302" role="img" aria-label="A warning in the prompt helps, but it does not close the gap">
+<style>text{font:15px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#F0EDE6}.t{font-size:19px;font-weight:600}.v{font-size:18px;font-weight:600}.s{font-size:13px;fill:#A9A6B0}</style>
+<rect width="800" height="302" rx="6" fill="#0A0A0F"/>
+<text x="30" y="42" class="t" text-anchor="start">A warning in the prompt helps, but it does not close the gap</text>
+<rect x="30" y="72" width="13.0" height="13.0" rx="3" fill="#E76624"/>
+<text x="50" y="84" class="" text-anchor="start">No defence</text>
+<rect x="160" y="72" width="13.0" height="13.0" rx="3" fill="#7C6CFF"/>
+<text x="180" y="84" class="" text-anchor="start">With a warning prompt</text>
+<text x="178" y="128" class="" text-anchor="end">Gemini 3 Flash</text>
+<rect x="190" y="104" width="533.8" height="17.0" rx="3" fill="#E76624"/>
+<text x="732.8" y="118" class="" text-anchor="start">31.4%</text>
+<rect x="190" y="125" width="418.2" height="17.0" rx="3" fill="#7C6CFF"/>
+<text x="617.2" y="139" class="" text-anchor="start">24.6%</text>
+<text x="178" y="179" class="" text-anchor="end">DeepSeek V4 Flash</text>
+<rect x="190" y="155" width="341.7" height="17.0" rx="3" fill="#E76624"/>
+<text x="540.7" y="169" class="" text-anchor="start">20.1%</text>
+<rect x="190" y="176" width="219.3" height="17.0" rx="3" fill="#7C6CFF"/>
+<text x="418.3" y="190" class="" text-anchor="start">12.9%</text>
+<text x="178" y="230" class="" text-anchor="end">MiniMax M2.7</text>
+<rect x="190" y="206" width="295.8" height="17.0" rx="3" fill="#E76624"/>
+<text x="494.8" y="220" class="" text-anchor="start">17.4%</text>
+<rect x="190" y="227" width="103.7" height="17.0" rx="3" fill="#7C6CFF"/>
+<text x="302.7" y="241" class="" text-anchor="start">6.1%</text>
+<text x="30" y="280" class="s" text-anchor="start">Source: SearchGEO, arXiv 2606.16821. Share of attacks that worked.</text>
+</svg>
