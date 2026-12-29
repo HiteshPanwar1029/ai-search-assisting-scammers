@@ -1,10 +1,10 @@
-# When AI gives you the scammer's number
+# How AI search is assisting scammers
 
 > **In progress.** The research is done and the test is being built. There are no results yet.
 
 Scammers plant fake helpline numbers online, and AI answers repeat them. I am building a test that measures how often this works, and how many real numbers a defence blocks by mistake.
 
-**[Read the full case study](https://hiteshpanwar1029.github.io/case-studies/fake-support-numbers.html)** · [The plan](PLAN.md) · [Sources](SOURCES.md)
+**[Read the full case study](https://hiteshpanwar1029.github.io/case-studies/ai-search-assisting-scammers.html)** · [The plan](PLAN.md) · [Sources](SOURCES.md)
 
 ## Why it matters
 
