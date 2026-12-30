@@ -34,15 +34,6 @@ These studies do not plant phone numbers, and the reports on fake helplines do n
 
 A small, closed web of invented companies, with an AI assistant that answers from it. I add fake-number pages a few at a time and record what the assistant says, first with no defence and then with three different ones.
 
-| Stage | Status |
-|---|---|
-| Research | Done |
-| Build the closed web | Next |
-| Label about 150 pages by hand | Planned |
-| Run the test with no defence | Planned |
-| Test the defences | Planned |
-| Publish results and code | Planned |
-
 Nothing is posted on the live internet, no real company is copied, and every phone number comes from a range reserved for fiction.
 
 ## Redraw the charts
